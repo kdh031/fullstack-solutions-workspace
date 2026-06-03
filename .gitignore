@@ -1,0 +1,38 @@
+# ==========================================
+# 1. Java / Spring Boot / Maven (backend/)
+# ==========================================
+**/target/
+**.class
+**.jar
+**.war
+*.mainData
+
+# ==========================================
+# 2. JavaScript / Node Ecosystem (Angular & React)
+# ==========================================
+**/node_modules/
+**/dist/
+**/.angular/
+**/build/
+**.log
+.eslintcache
+
+# ==========================================
+# 3. Environment Secrets (Crucial Safety)
+# ==========================================
+**.env
+**.env.local
+**.env.*.local
+
+# ==========================================
+# 4. IDE Tooling Clutter (VS Code & System)
+# ==========================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+Thumbs.db

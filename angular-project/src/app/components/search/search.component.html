@@ -1,0 +1,19 @@
+<div style="border: 1px solid #ccc; padding: 20px; border-radius: 8px; max-width: 400px; margin-top: 20px;">
+  <h2>Search Database (Angular)</h2>
+  
+  <button (click)="handleFetch()" [disabled]="isLoading">
+    Fetch Data from Java
+  </button>
+
+  <hr style="margin: 15px 0; border: 0; border-top: 1px solid #eee;">
+
+  @if (isLoading) {
+    <p style="color: #666; font-style: italic;">Loading data from backend...</p>
+  } 
+  
+  @else {
+    <p style="font-weight: 500; color: #2c3e50;">
+      {{ message }}
+    </p>
+  }
+</div>

@@ -1,0 +1,38 @@
+.search-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 400px;
+  margin-top: 20px;
+  background-color: #ffffff;
+}
+
+.fetch-btn {
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.fetch-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.divider {
+  margin: 15px 0;
+  border: 0;
+  border-top: 1px solid #eee;
+}
+
+.status-text {
+  margin: 10px 0 0 0;
+}
+
+.status-text.loading {
+  color: #666;
+  font-style: italic;
+}
+
+.status-text.result {
+  font-weight: 500;
+  color: #2c3e50;
+}

@@ -1,0 +1,40 @@
+<div class="dashboard-container">
+  
+  <aside class="sidebar">
+    <h3>Dashboard</h3>
+    <hr class="sidebar-divider" />
+    <ul class="nav-list">
+      <li class="nav-item">
+        <button 
+          (click)="setActiveTab('search')"
+          [class.active]="activeTab === 'search'"
+          class="nav-btn">
+          🔍 Auto-Complete Search
+        </button>
+      </li>
+      <!-- Adding another component button
+      <li style="margin-bottom: 10px;">
+        <button 
+          (click)="setActiveTab('twosum')"
+          [style.font-weight]="activeTab === 'twosum' ? 'bold' : 'normal'"
+          style="width: 100%; padding: 8px; text-align: left;">
+          ➕ Two Sum Problem
+        </button>
+      </li> -->
+    </ul>
+  </aside>
+
+  <main class="main-content">
+    <h1>Full-Stack Solutions Workspace (Angular)</h1>
+    
+    @if (activeTab === 'search') {
+      <app-search></app-search>
+    }
+    <!--Adding another component 
+    @if (activeTab === 'twosum') {
+      <app-twosum></app-twosum>
+    } -->
+
+    </main>
+
+</div>
